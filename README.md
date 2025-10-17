@@ -1,0 +1,2 @@
+# privacy_policy_GardenEmotion
+EmotionGardenアプリのプライバシーポリシー
